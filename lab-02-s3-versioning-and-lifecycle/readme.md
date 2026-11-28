@@ -31,6 +31,8 @@ Thanks to this lab, I gained a better understanding of how object versioning wor
 
 These features can be especially useful when updating files, as previous versions can be preserved in case something goes wrong. Lifecycle rules also allow us to define a retention period before old versions are automatically deleted, helping prevent unnecessary storage usage while maintaining recovery capabilities.
 
+Currently this lab was done in a sandbox environment, i hope to replicate it using a normal s3 service to see the long term effect.
+
 **Status**
 
 Completed
