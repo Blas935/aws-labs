@@ -12,8 +12,8 @@ The goal is to learn by doing, document the process, and keep track of my progre
 |---|---|---|---|---|
 | 01 | [Static Website on S3](./lab-01-s3-static-website) | S3, IAM | Beginner | Completed |
 | 02 | [S3 Versioning and Lifecycle](./lab-02-s3-versioning-and-lifecycle) | S3 | Beginner | Completed |
-| 03 | [IAM Users and Policies](./lab-03-iam-users-and-policies) | IAM | Beginner | Pending |
-| 04 | [EC2 Web Server](./lab-04-ec2-web-server) | EC2 | Beginner | Pending |
+| 03 | [IAM Users and Policies](./lab-03-iam-users-and-policies) | IAM | Beginner | Completed |
+| 04 | [EC2 Web Server](./lab-04-ec2-web-server) | EC2 | Beginner | In progress |
 | 05 | [EC2 Persistent Storage](lab-05-ec2-persistent-storage) | EC2, EBS | Beginner | Pending |
 | 06 | [CloudWatch Monitoring](lab-06-cloudwatch-monitoring) | EC2, CloudWatch | Beginner | Pending |
 | 07 | [Custom VPC](lab-07-custom-vpc) | VPC | Intermediate | Pending |
@@ -44,7 +44,7 @@ Each lab is self-contained and includes:
 **What I'm currently working on**
 
 
-**Lab 3 IAM Users and Policies**
+**Lab-04-ec2-web-server**
 
 - Pending completion.
 
